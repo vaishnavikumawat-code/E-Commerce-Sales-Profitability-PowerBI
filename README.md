@@ -4,13 +4,6 @@ An interactive, single-page **Microsoft Power BI** dashboard designed to evaluat
 
 ---
 
-## Dashboard Preview
-
-![E-Commerce Sales Forecasting & Profitability Analysis](dashboard_preview.png)
-
-
----
-
 ## Key Performance Indicators (KPI Overview)
 
 | KPI Metric | Value | Business Context |
